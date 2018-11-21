@@ -1,0 +1,1 @@
+Unity version at least 5.6 needed for this project. 
